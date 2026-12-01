@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>WISDOM · Упаковка блога в Instagram</title>
+<meta name="description" content="Пошаговая шпаргалка по мастер-классу Анны Корнеевой: что сделать с профилем Instagram, в каком порядке, главные мысли эфира и все файлы агента-упаковщика.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --milk:#FFFDFB; --cream:#F8F4F0; --sand:#F1E8E0;
+  --nude:#D6B79E; --camel:#C9A78C;
+  --powder:#E2EBF0; --bluegrey:#D5E1E7;
+  --honey:#F0C66E;
+  --ink:#414141; --grey:#77716C;
+  --line:#E9E0D7;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--milk);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+ul,ol{list-style:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--grey);font-weight:400}
+.num{font-size:12px;letter-spacing:.2em;color:var(--camel);font-weight:400}
+b,strong{font-weight:400;color:var(--ink)}
+em.s{font-family:var(--serif);font-style:italic;color:var(--camel);font-weight:300}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,253,251,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.6fr);gap:0 28px;align-items:center;height:80px}
+.bar .left{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--grey)}
+.mark{text-align:center;line-height:1}
+.mark b{display:block;font-weight:300;font-size:26px;letter-spacing:.62em;margin-right:-.62em}
+.mark span{display:block;margin-top:9px;font-size:9.5px;letter-spacing:.5em;margin-right:-.5em;color:var(--camel);font-weight:400}
+nav{display:flex;justify-content:flex-end;gap:24px;font-size:13px;letter-spacing:.04em;white-space:nowrap}
+nav a{position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .5s ease}
+nav a:hover::after{transform:scaleX(1)}
+nav .join{color:var(--camel)}
+
+/* hero */
+.intro{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,90px);align-items:center;padding-top:clamp(44px,6vw,90px);padding-bottom:clamp(44px,5.5vw,80px)}
+.intro h1{font-weight:300;font-size:clamp(38px,4.6vw,68px);line-height:1.04;letter-spacing:-.012em;margin:20px 0 22px}
+.intro h1 em{font-family:var(--serif);font-style:italic;font-weight:300;color:var(--camel);letter-spacing:0}
+.lead{max-width:620px;color:var(--grey);font-size:18px}
+.lead b{font-weight:400;color:var(--ink)}
+.byline{margin-top:22px;font-size:13px;color:var(--grey);letter-spacing:.04em}
+.byline b{letter-spacing:0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.intro svg.sky{position:absolute;right:-40px;top:-30px;width:560px;height:320px;pointer-events:none;opacity:.85}
+.sky .dust{fill:var(--nude);opacity:.35}
+.sky .link{stroke:var(--nude);stroke-width:.7;fill:none;stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 3.4s ease forwards .3s}
+.sky .star{fill:var(--milk);stroke:var(--camel);stroke-width:1}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+.three{position:relative;z-index:1;background:var(--cream);padding:30px 30px 26px;border-top:1px solid var(--ink)}
+.three .eyebrow{display:block;margin-bottom:16px}
+.three h2{font-family:var(--serif);font-weight:300;font-size:clamp(28px,2.7vw,38px);line-height:1.12;margin-bottom:20px}
+.three li{display:grid;grid-template-columns:34px 1fr;padding:13px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.three li .num{padding-top:3px}
+.three li b{display:block;font-size:17px;margin-bottom:2px}
+.three li span{color:var(--grey)}
+.three .note{margin-top:14px;font-size:13px;color:var(--grey);line-height:1.5}
+
+.btn{display:inline-block;background:var(--honey);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;padding:18px 32px;border-radius:3px;transition:background .4s}
+.btn:hover{background:#ECBA55}
+.btn.ghost{background:transparent;border:1px solid var(--ink);padding:17px 31px}
+.btn.ghost:hover{background:var(--ink);color:var(--milk)}
+.btn.small{padding:12px 20px;font-size:11px}
+
+/* sections */
+section{padding:clamp(64px,8vw,120px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,5vw,90px);align-items:end;margin-bottom:clamp(36px,4.5vw,64px)}
+.sec-head h2{font-weight:300;font-size:clamp(32px,3.6vw,52px);line-height:1.08;letter-spacing:-.01em;margin-top:16px}
+.sec-head h2 em{font-family:var(--serif);font-style:italic;color:var(--camel)}
+.sec-head p{color:var(--grey);max-width:560px}
+.alt{background:var(--cream)}
+
+/* ways */
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.way{padding:30px 30px 34px 0;border-bottom:1px solid var(--line)}
+.way+.way{padding-left:30px;border-left:1px solid var(--line)}
+.way .num{display:block;margin-bottom:14px}
+.way h3{font-weight:400;font-size:21px;line-height:1.2;margin-bottom:10px}
+.way p{color:var(--grey);font-size:15.5px;line-height:1.55}
+.way .tag{display:inline-block;margin-top:16px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--camel)}
+
+/* progress */
+.prog{display:flex;align-items:center;gap:18px;margin-bottom:34px;font-size:13px;color:var(--grey)}
+.prog .bar2{flex:1;height:2px;background:var(--line);position:relative;max-width:420px}
+.prog .bar2 i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--camel);transition:width .6s ease}
+.prog button{font-size:11px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:2px;color:var(--grey)}
+.prog button:hover{color:var(--ink);border-color:var(--ink)}
+
+/* steps */
+.steps{border-top:1px solid var(--ink)}
+.step{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 clamp(16px,3vw,48px);padding:clamp(30px,3.6vw,52px) 0;border-bottom:1px solid var(--line)}
+.step .n{font-variant-numeric:lining-nums;font-family:var(--serif);font-weight:300;font-size:clamp(46px,5vw,72px);line-height:.9;color:var(--nude)}
+.step.done .n{color:var(--camel)}
+.step h3{font-weight:300;font-size:clamp(26px,2.7vw,38px);line-height:1.1;letter-spacing:-.005em}
+.step h3 small{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--camel);font-weight:400;margin-bottom:10px}
+.step .why{margin-top:12px;color:var(--grey);font-size:17px;max-width:720px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);margin-top:26px}
+.cols.one{grid-template-columns:minmax(0,1fr);max-width:820px}
+.step>div,.cols>*,.blk{min-width:0}
+.blk h4{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--grey);font-weight:400;margin-bottom:10px}
+.blk li{position:relative;padding:9px 0 9px 20px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5}
+.blk li:last-child{border-bottom:1px solid var(--line)}
+.blk li::before{content:"";position:absolute;left:0;top:19px;width:6px;height:6px;border-radius:50%;border:1px solid var(--camel)}
+.blk p{font-size:15.5px;line-height:1.55;color:var(--grey)}
+.blk p+p{margin-top:8px}
+.do{margin-top:26px;background:var(--cream);padding:20px 24px;display:flex;gap:18px;align-items:flex-start;justify-content:space-between;border-left:2px solid var(--honey)}
+.alt .do{background:var(--milk)}
+.do div{font-size:15.5px;max-width:640px}
+.do b{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--camel);margin-bottom:6px}
+.chk{flex:none;display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);cursor:pointer;user-select:none;padding-top:2px}
+.chk input{appearance:none;width:20px;height:20px;border:1px solid var(--camel);border-radius:2px;background:var(--milk);position:relative;cursor:pointer;transition:background .3s}
+.chk input:checked{background:var(--honey);border-color:var(--honey)}
+.chk input:checked::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid var(--ink);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.example{margin-top:10px;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.35;color:var(--ink);padding:14px 0 14px 18px;border-left:1px solid var(--nude)}
+.example small{display:block;margin-top:6px;font-family:var(--sans);font-style:normal;font-size:12px;color:var(--grey);letter-spacing:.03em}
+.pos5{counter-reset:p;margin-top:6px}
+.pos5 li{counter-increment:p;padding-left:34px}
+.pos5 li::before{content:counter(p);border:0;width:auto;height:auto;top:9px;color:var(--camel);font-size:12px;letter-spacing:.1em;border-radius:0}
+
+/* formulas */
+.forms{border-top:1px solid var(--line);margin-top:6px}
+.forms details{border-bottom:1px solid var(--line)}
+.forms summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) 22px;align-items:baseline;gap:6px;padding:14px 0;font-size:16px}
+.forms summary::-webkit-details-marker{display:none}
+.forms summary .num{padding-top:2px}
+.forms summary::after{content:"+";color:var(--camel);font-size:20px;line-height:1;text-align:right;transition:transform .3s}
+.forms details[open] summary::after{content:"–"}
+.forms .body{padding:0 0 20px 34px;display:grid;gap:10px;font-size:15px;color:var(--grey);max-width:760px}
+.forms .body .pat{color:var(--ink);font-size:15px;background:var(--cream);padding:10px 14px;margin-left:-14px}
+.forms .body .real{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.35;color:var(--ink)}
+.forms .body .go{font-size:13.5px}
+.forms .body .go b{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--camel)}
+
+/* tables */
+.tbl{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+.tbl th{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--grey);font-weight:400;text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--ink)}
+.tbl td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.45}
+.tbl td:first-child{white-space:nowrap;font-weight:400}
+.tbl td span{color:var(--grey)}
+
+/* ideas */
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,34px)}
+.idea{background:var(--milk);padding:26px 26px 28px;border-top:1px solid var(--ink)}
+.idea .num{display:block;margin-bottom:12px}
+.idea h3{font-weight:400;font-size:19px;line-height:1.25;margin-bottom:10px}
+.idea p{font-size:15px;color:var(--grey);line-height:1.55}
+.idea q{display:block;margin-top:12px;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink);quotes:none;line-height:1.3}
+
+
+/* ideas section */
+.ideas .idea{background:var(--cream)}
+.hw{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0;margin-top:clamp(36px,4.5vw,64px);border-top:1px solid var(--ink)}
+.hw .a{padding:34px 40px 36px 0}
+.hw .b{padding:34px 0 36px 40px;border-left:1px solid var(--line)}
+.hw h3{font-weight:300;font-size:clamp(26px,2.8vw,38px);line-height:1.12;margin:14px 0 20px}
+.hw h3 em{font-family:var(--serif);font-style:italic;color:var(--camel)}
+.hw .blk li{font-size:16px}
+.hw p{color:var(--grey);font-size:15.5px;margin-bottom:14px}
+.hw .dates{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px}
+.hw .dt b{font-variant-numeric:lining-nums;display:block;font-family:var(--serif);font-weight:300;font-size:34px;line-height:1;color:var(--camel)}
+.hw .dt span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--grey)}
+@media (max-width:900px){.hw{grid-template-columns:1fr}.hw .a{padding:28px 0}.hw .b{padding:28px 0;border-left:0;border-top:1px solid var(--line)}}
+
+/* files */
+.files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,64px);border-top:1px solid var(--ink)}
+.file{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line)}
+.file .fn{font-family:var(--serif);font-size:30px;line-height:1;color:var(--nude);font-weight:300}
+.file h4{font-weight:400;font-size:17px;line-height:1.3}
+.file p{font-size:14px;color:var(--grey);line-height:1.45;margin-top:3px}
+.file .ext{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--camel)}
+.file a.dl{white-space:nowrap;font-size:11px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px;margin-top:4px;transition:color .3s,border-color .3s}
+.file a.dl:hover{color:var(--camel);border-color:var(--camel)}
+.bigdl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;background:var(--cream);padding:30px 34px;margin-bottom:34px;border-left:2px solid var(--honey)}
+.bigdl h3{font-weight:300;font-size:clamp(24px,2.4vw,32px);line-height:1.15}
+.bigdl p{color:var(--grey);font-size:15px;margin-top:6px;max-width:560px}
+
+/* agent */
+.agent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.tabs{display:flex;gap:8px;margin-bottom:22px}
+.tab{padding:10px 18px;border:1px solid var(--line);font-size:13px;letter-spacing:.06em;border-radius:2px;transition:background .3s,border-color .3s}
+.tab.on{background:var(--ink);color:var(--milk);border-color:var(--ink)}
+.pane{display:none}.pane.on{display:block}
+.ol{counter-reset:o}
+.ol li{counter-increment:o;position:relative;padding:12px 0 12px 44px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5}
+.ol li:last-child{border-bottom:1px solid var(--line)}
+.ol li::before{content:counter(o,decimal-leading-zero);position:absolute;left:0;top:13px;font-size:12px;letter-spacing:.12em;color:var(--camel)}
+.copybox{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.copymsg{font-size:13px;color:var(--grey)}
+.stages{counter-reset:g}
+.stages li{counter-increment:g;position:relative;padding:14px 0 14px 54px;border-top:1px solid var(--line)}
+.stages li:last-child{border-bottom:1px solid var(--line)}
+.stages li::before{content:counter(g);position:absolute;left:0;top:8px;font-family:var(--serif);font-size:32px;color:var(--nude);font-weight:300}
+.stages b{display:block;font-size:16.5px}
+.stages span{font-size:14.5px;color:var(--grey)}
+.tips{margin-top:26px;padding:20px 24px;background:var(--cream)}
+.tips h4{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--camel);font-weight:400;margin-bottom:8px}
+.tips li{font-size:15px;padding:5px 0 5px 18px;position:relative;line-height:1.5}
+.tips li::before{content:"";position:absolute;left:0;top:14px;width:5px;height:5px;border-radius:50%;background:var(--nude)}
+
+/* etalons */
+.et{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,2.4vw,36px)}
+.et a.it{display:block;padding:18px 0 20px;border-top:1px solid var(--line);transition:padding .4s}
+.et a.it:hover{padding-left:8px}
+.et .nm{font-weight:400;font-size:18px;line-height:1.2}
+.et .hd{font-size:13px;color:var(--camel);letter-spacing:.04em}
+.et .fm{margin-top:6px;font-size:14.5px;color:var(--grey);line-height:1.45}
+.et .to{margin-top:6px;font-size:13px;color:var(--ink);line-height:1.45}
+.et .to b{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--camel);margin-right:6px}
+.et-wrap{border-bottom:1px solid var(--line)}
+
+/* faq */
+.faq{max-width:860px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-size:19px;line-height:1.3;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:18px;color:var(--camel);font-size:24px}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 0 22px;color:var(--grey);font-size:16px;max-width:700px}
+.faq .a b{color:var(--ink)}
+
+/* next */
+.next{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+.next .c{padding:clamp(48px,6vw,86px) 0}
+.next .c+.c{border-left:1px solid var(--line);padding-left:clamp(24px,5vw,80px)}
+.next h3{font-weight:300;font-size:clamp(26px,2.8vw,38px);line-height:1.12;margin:16px 0 14px;max-width:440px}
+.next p{color:var(--grey);max-width:440px;margin-bottom:28px}
+
+footer{background:var(--cream);padding:50px 0 44px}
+footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+footer .mark{text-align:left}footer .mark b{font-size:20px}
+footer small{font-size:12px;color:var(--grey);max-width:520px;line-height:1.5}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.sky .link{animation:none;stroke-dashoffset:0}}
+
+@media (max-width:1280px){.bar .left{display:none}.bar{grid-template-columns:auto 1fr}.mark{text-align:left}}
+@media (max-width:1100px){
+  .ideas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .et{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .bar{grid-template-columns:auto 1fr;height:68px}
+  .bar .left{display:none}
+  .mark{text-align:left}.mark b{font-size:21px}
+  nav{gap:16px;font-size:12px}
+  nav a:not(.join):not([href="#files"]):not([href="#route"]){display:none}
+  .intro .wrap,.sec-head,.agent,.next{grid-template-columns:1fr}
+  .intro svg.sky{width:360px;height:220px;right:-80px;top:-20px;opacity:.5}
+  .ways{grid-template-columns:1fr}
+  .way,.way+.way{padding:26px 0;border-left:0}
+  .step{grid-template-columns:minmax(0,1fr)}
+  .step .n{margin-bottom:10px;font-size:48px}
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .tbl,.tbl tbody,.tbl tr,.tbl td{word-break:normal;overflow-wrap:anywhere}
+  .tbl td:first-child{padding-right:10px}
+  .files{grid-template-columns:1fr}
+  .bigdl{grid-template-columns:1fr}
+  .next .c+.c{border-left:0;border-top:1px solid var(--line);padding-left:0}
+  .do{flex-direction:column}
+  .tbl td:first-child{white-space:normal}
+}
+@media (max-width:600px){
+  .ideas,.et{grid-template-columns:1fr}
+  .file{grid-template-columns:36px minmax(0,1fr)}
+  .file a.dl{grid-column:2}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="left">Практикум · 1 декабря 2026</div>
+    <a class="mark" href="#top" aria-label="WISDOM"><b>WISDOM</b><span>ПРАКТИКУМ</span></a>
+    <nav>
+      <a href="#route">Маршрут</a>
+      <a href="#ideas">Мысли эфира</a>
+      <a href="#files">Файлы</a>
+      <a href="#agent">Агент</a>
+      <a href="#etalons">Эталоны</a>
+      <a href="#faq" class="join">Вопросы</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="intro">
+  <svg class="sky" viewBox="0 0 560 320" aria-hidden="true">
+    <g id="dust"></g>
+    <path class="link" d="M300 90 L190 190 L330 250 L460 170 Z"/>
+    <circle class="star" cx="300" cy="90" r="6"/><circle class="star" cx="190" cy="190" r="5"/>
+    <circle class="star" cx="330" cy="250" r="5"/><circle class="star" cx="460" cy="170" r="5"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Мастер-класс Анны Корнеевой · WISDOM</div>
+      <h1>Упаковка блога <em>в Instagram</em></h1>
+      <p class="lead">Пошаговая шпаргалка по эфиру: что сделать с профилем и в каком порядке, какие мысли важно запомнить и где лежат <b>все файлы агента-упаковщика</b>. Возвращайтесь к ней, когда будете переупаковывать профиль.</p>
+      <p class="byline">Автор метода и ведущая — <b>Анна Корнеева</b>. Страница собрана по материалам эфира 1 декабря.</p>
+      <div class="hero-actions">
+        <a class="btn" href="files/agent-upakovshchik-dlya-uchastnic.zip" download="АГЕНТ-УПАКОВЩИК-для-участниц.zip">Скачать агента-упаковщика</a>
+        <a class="btn ghost" href="#route">Идти по шагам</a>
+      </div>
+    </div>
+    <div class="three rv">
+      <span class="eyebrow">Главный принцип</span>
+      <h2>Новый человек пришёл из рилса. У вас 3 секунды.</h2>
+      <ul>
+        <li><span class="num">01</span><div><b>Кто вы?</b><span>Имя, ниша, роль. Профиль понятен с первого взгляда.</span></div></li>
+        <li><span class="num">02</span><div><b>Что я получу?</b><span>Результат цифрой: что меняется у тех, кто с вами.</span></div></li>
+        <li><span class="num">03</span><div><b>Что сделать дальше?</b><span>Одно действие: подписаться, перейти по ссылке, написать слово.</span></div></li>
+      </ul>
+      <p class="note">Шапку пишем для того, кто видит вас впервые. Старые подписчики её почти не открывают.</p>
+    </div>
+  </div>
+</div>
+
+<!-- THREE WAYS -->
+<section id="ways">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num rv">С чего начать</div><h2 class="rv">Три способа пройти <em>мастер-класс</em></h2></div>
+      <p class="rv">Главное, чтобы вы поняли принцип и подход. Инструмент выбирайте по своему уровню: любой из трёх приводит к готовой упаковке.</p>
+    </div>
+    <div class="ways">
+      <div class="way rv"><span class="num">Вариант 1</span><h3>Вручную, по старинке</h3><p>Слушаете или читаете эту страницу и от руки пишете шапку, самопрезентацию и закрепы. Принцип тот же, нейросеть не обязательна: у вас есть своя голова, и она справится.</p><span class="tag">Для любого уровня</span></div>
+      <div class="way rv"><span class="num">Вариант 2</span><h3>Вместе с нейросетью</h3><p>Бесплатная или платная: закидываете в неё ответы на 15 вопросов анкеты и дальше вместе «крутите» шапку, посты и хайлайтсы. Чем больше контекста вы даёте, тем точнее результат.</p><span class="tag">Усовершенствованный</span></div>
+      <div class="way rv"><span class="num">Вариант 3</span><h3>С агентом-упаковщиком</h3><p>Платный Claude или ChatGPT, лучше с компьютера. Загружаете архив с агентом, и он сам ведёт вас по анкете, разбирает конкурентов и выдаёт упаковку: шапку, хайлайтсы и 3 закрепа с текстами.</p><span class="tag">Продвинутый</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROUTE -->
+<section id="route" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num rv">Пошаговый маршрут</div><h2 class="rv">Что сделать с профилем, <em>шаг за шагом</em></h2></div>
+      <p class="rv">От подготовки до проверки. Отмечайте галочкой, что уже сделано: прогресс сохранится в вашем браузере, и вы сможете вернуться к странице в любой момент.</p>
+    </div>
+
+    <div class="prog rv"><span id="pt">Сделано: 0 из 11</span><div class="bar2"><i id="pb"></i></div><button id="reset" type="button">Сбросить</button></div>
+
+    <div class="steps" id="steps">
+
+      <!-- 00 -->
+      <article class="step rv" data-id="s0">
+        <div class="n">00</div>
+        <div>
+          <h3><small>До начала</small>Соберите материал, из которого делается упаковка</h3>
+          <p class="why">Нейросеть и вы сами упаковываете только то, что есть. Без фактов, историй и цифр получится общий текст.</p>
+          <div class="cols">
+            <div class="blk"><h4>Подготовьте</h4><ul>
+              <li><b>Ответы на 15 вопросов</b> анкеты в одном документе. Можно надиктовать голосом и сохранить расшифровку. Красивые формулировки не нужны.</li>
+              <li>Регалии, продукты с ценами, 3–5 кейсов, отзывы, скриншоты благодарностей.</li>
+              <li>Ссылки на 2–3 профиля, чья упаковка вам нравится, и по 1–2 поста «Обо мне», «Услуги», «Кейсы».</li>
+            </ul></div>
+            <div class="blk"><h4>К каждому референсу</h4><p>Напишите 1–2 предложения: что именно нравится и что хочется адаптировать для своего блога. Чужие тексты и визуалы не копируем.</p><h4 style="margin-top:20px">Точка А</h4><p>Сделайте скриншот своего профиля прямо сейчас, до переупаковки. Потом приятно сравнить «до» и «после».</p></div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Скачайте анкету, ответьте на вопросы, сохраните скриншот текущего профиля.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 01 -->
+      <article class="step rv" data-id="s1">
+        <div class="n">01</div>
+        <div>
+          <h3><small>Основа</small>Позиционирование в 5 шагов</h3>
+          <p class="why">Упаковка без позиционирования не работает. Позиционирование отвечает на пять вопросов: кто вы, какую ценность даёте, кому, почему вам доверять больше, чем другим, и какой результат человек получает.</p>
+          <div class="cols">
+            <div class="blk"><h4>Пять шагов метода Анны</h4><ul class="pos5">
+              <li><b>Ключевая ценность.</b> За что вам будут платить снова и снова. Выберите 1–2 «золотых навыка».</li>
+              <li><b>Целевая аудитория.</b> Кто они, их 3–5 болей и желаний. И с кем вы не работаете.</li>
+              <li><b>УТП и отличия.</b> 3–5 тезисов «почему именно я».</li>
+              <li><b>Айдентика.</b> Цвета, шрифты, голос бренда. Стиль должен усиливать позиционирование.</li>
+              <li><b>Экспертность в продуктах.</b> Линейка, результат по каждому продукту, соцдоказательства.</li>
+            </ul></div>
+            <div class="blk"><h4>Формулы для ответа</h4>
+              <div class="example">«Я помогаю [кому] получать [какой результат] через [каким способом], без [чего они не хотят]»<small>УТП</small></div>
+              <div class="example">«Я — [кто], помогаю [кому] решить [какую задачу] через [мой подход], чтобы [какой результат]»<small>Ответ на вопросы анкеты</small></div>
+              <p style="margin-top:14px">Подробный метод, артефакты медийности и формула продвижения 2026 лежат в файле №02.</p>
+            </div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Запишите одной фразой УТП по формуле. Это основа для шапки.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 02 -->
+      <article class="step rv" data-id="s2">
+        <div class="n">02</div>
+        <div>
+          <h3><small>Профиль</small>Аватар</h3>
+          <p class="why">Аватар обрезается в круг и показывается крошечным. Узнаваемость строится на лице крупным планом.</p>
+          <div class="cols">
+            <div class="blk"><h4>Как правильно</h4><ul>
+              <li>Лицо занимает большую часть кадра: голова и плечи.</li>
+              <li>Взгляд в камеру, уверенное дружелюбное выражение.</li>
+              <li>Мягкий свет, однотонный фон, без текста и мелких деталей.</li>
+            </ul></div>
+            <div class="blk"><h4>Как не надо</h4><ul>
+              <li>Мелкая фотография, где человека не разглядеть.</li>
+              <li>Общий план, логотип вместо лица, «случайный» кадр.</li>
+            </ul><p style="margin-top:14px">У сильных профилей аватар узнаётся сразу: свой фон, свой цвет, своя деталь в кадре.</p></div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Выберите кадр, где вы крупно, смотрите в камеру, фон однотонный. Нет такого кадра — запланируйте мини-съёмку.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 03 -->
+      <article class="step rv" data-id="s3">
+        <div class="n">03</div>
+        <div>
+          <h3><small>Профиль</small>Имя профиля — жирная строка</h3>
+          <p class="why">Это строка, которую индексирует поиск Instagram. Пишем сюда то, что люди ищут: роль, нишу, иногда город.</p>
+          <div class="cols">
+            <div class="blk"><h4>7 вариантов</h4>
+              <table class="tbl">
+                <tr><td>Имя + ниша</td><td><span>Женя Старилова | Контент маркетинг</span></td></tr>
+                <tr><td>Имя + 3 ключа</td><td><span>Светлана Мёллер | гештальт | групповая терапия | сексолог</span></td></tr>
+                <tr><td>Только ключи</td><td><span>дипломированный маркетолог | REELS | SMM</span></td></tr>
+                <tr><td>Статус + имя + город</td><td><span>Доктор Наталья Зубарева | Москва</span></td></tr>
+                <tr><td>Имя + компания</td><td><span>Павел Гительман | Gitelman Group LLC</span></td></tr>
+                <tr><td>ФАМИЛИЯ ▪ ключи</td><td><span>БЕЛОЧКИНА▪ПРОДАЖИ▪ПСИХОЛОГИЯ▪СКРИПТЫ</span></td></tr>
+                <tr><td>Только имя</td><td><span>когда имя уже бренд</span></td></tr>
+              </table></div>
+            <div class="blk"><h4>Правила</h4><ul>
+              <li><b>Для эксперта:</b> берём «имя + ниша» или «имя + 3 ключа».</li>
+              <li>Думайте, как ищет клиент: «йога Москва», «пиар», специалист по методу. Чтобы работать только с Москвой, добавьте город, а чтобы со всем миром, уберите.</li>
+              <li>Одна сфера или две близкие. До 30 знаков.</li>
+              <li>Эта строка меняется реже остальной шапки.</li>
+            </ul></div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Напишите 2–3 варианта по схеме «имя | ключевое слово» и выберите тот, который ищут чаще.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 04 -->
+      <article class="step rv" data-id="s4">
+        <div class="n">04</div>
+        <div>
+          <h3><small>Сердце упаковки</small>Шапка профиля, до 150 знаков</h3>
+          <p class="why">Шапка отвечает на два вопроса: почему вам можно доверять и зачем здесь оставаться. Остальное лишнее. Это живой организм: её меняют под ваш запуск и проект.</p>
+          <div class="cols">
+            <div class="blk"><h4>Анатомия: 5 элементов</h4><ul>
+              <li><b>Аватар.</b> Лицо крупно, взгляд в камеру.</li>
+              <li><b>Имя профиля</b> с ключевыми словами.</li>
+              <li><b>Первая строка:</b> что делаю и для кого + цифра. «Обучила 1200+ маркетологов».</li>
+              <li><b>Вторая строка:</b> масштаб, статус или обещание блога. «Здесь о том, как…».</li>
+              <li><b>Ссылка</b> на следующий шаг воронки.</li>
+            </ul><p style="margin-top:12px">Всё вместе: до 150 знаков, одна цифра, одно действие.</p></div>
+            <div class="blk"><h4>Правила из эфира</h4><ul>
+              <li><b>Результат вместо процесса.</b> «Исследую» убираем: читателю важно, что он получит.</li>
+              <li><b>Крупный факт в первую строку.</b> Масштаб и бренды работают: «управляла миллиардами», «3000+ человек на каждом фестивале».</li>
+              <li><b>Цифра сильнее прилагательного.</b> «50+ запусков» лучше, чем «опытный продюсер».</li>
+              <li><b>Ближайший запуск с датой</b> и слово «бесплатно», если это так. Человек боится нажать на ссылку, думая, что сейчас попросят деньги.</li>
+              <li><b>Смотрите глазами клиента.</b> Хотите работать с предпринимателями — выбирайте тот триггер, который важен именно им.</li>
+              <li>Не дублируйте слова и сокращайте, чтобы влезть в лимит.</li>
+            </ul></div>
+          </div>
+
+          <div class="blk" style="margin-top:30px"><h4>11 формул шапки — выберите свою</h4>
+            <div class="forms">
+              <details><summary><span class="num">01</span><span>Что делаю + для кого + цифра + обещание блога</span></summary><div class="body">
+                <div class="pat">[Что делаю] для [кого]. [Результат цифрой]. Здесь о том, как [обещание]</div>
+                <div class="real">«Создаю контент-стратегии для онлайн-школ и блогеров. Обучила 1200+ маркетологов. Здесь о том, как продавать через блог и оставаться собой»</div>
+                <div class="go"><b>Почему работает</b> Ясно, кто, для кого и почему верить; вторая строка обещает пользу от подписки.</div></div></details>
+              <details><summary><span class="num">02</span><span>Титул + результат одной строкой</span></summary><div class="body">
+                <div class="pat">[ТИТУЛ КАПСОМ]. [Тысячи/сотни] [кого] получили [результат] благодаря [методу]</div>
+                <div class="real">«КОРОЛЕВА МУЖСКОЙ ПСИХОЛОГИИ. Тысячи девушек построили богатые отношения благодаря моей методике»</div>
+                <div class="go"><b>Почему работает</b> Титул запоминается, вторая строка доказывает его массовым результатом.</div></div></details>
+              <details><summary><span class="num">03</span><span>Достижение → новый проект → продукт с датой</span></summary><div class="body">
+                <div class="pat">[Крупное достижение] / [Новый проект] / [Продукт] [даты] + призыв ⬇</div>
+                <div class="real">«С командой создал млрд. бизнес / Новый бизнес / Тренинг для предпринимателей 26–27.11. Вступай в чат и смотри программу»</div>
+                <div class="go"><b>Почему работает</b> Достижение даёт доверие, дата срочность, призыв говорит, что делать. Для нас одна из самых подходящих.</div></div></details>
+              <details><summary><span class="num">04</span><span>Мой результат + масштаб + деньги</span></summary><div class="body">
+                <div class="pat">[Мой результат цифрой] / [Масштаб школы] + [аккаунт отзывов] / Как зарабатывать [сумма] на [чём] 👇</div>
+                <div class="real">«Набираю 50к подписчиков в месяц / самая большая школа по REELS в СНГ / Как зарабатывать от 300к на рилс 👇»</div>
+                <div class="go"><b>Почему работает</b> Три доказательства подряд: личный результат, масштаб, деньги для подписчика.</div></div></details>
+              <details><summary><span class="num">05</span><span>Интрига-анонс с датой</span></summary><div class="body">
+                <div class="pat">[Вопрос-желание аудитории]? Подпишись и жди [дата]</div>
+                <div class="real">«Как стать роскошной, богатой и красивой женщиной в 2027 году? Оформить подписку на этот блог и ждать 7 декабря»</div>
+                <div class="go"><b>Почему работает</b> Шапка работает как анонс запуска. Дата держит внимание. Подходит, когда аудитория уже есть.</div></div></details>
+              <details><summary><span class="num">06</span><span>Регалии списком с эмодзи</span></summary><div class="body">
+                <div class="pat">[эмодзи] Направление / [эмодзи] Стаж / [эмодзи] Проект 1 / Проект 2</div>
+                <div class="real">«Превентивная медицина / Практикующий врач, стаж 15 лет / Создатель проекта / Основатель лаборатории»</div>
+                <div class="go"><b>Почему работает</b> Для ниш, где важны квалификация и доверие. Каждый проект ведёт на свой аккаунт.</div></div></details>
+              <details><summary><span class="num">07</span><span>Роли через точку + контакт</span></summary><div class="body">
+                <div class="pat">[Роль]. [Роль]. [Личная роль]. Ассистент: [контакт]</div>
+                <div class="real">«Предприниматель. Исследователь. Муж и отец»</div>
+                <div class="go"><b>Почему работает</b> Когда имя уже бренд, шапка показывает человека, а не продукт.</div></div></details>
+              <details><summary><span class="num">08</span><span>Роль + метафора</span></summary><div class="body">
+                <div class="pat">[Роль] / [Обещание одной фразой-метафорой]</div>
+                <div class="real">«Предприниматель и продюсер / Делаю из маленьких экспертов больших»</div>
+                <div class="go"><b>Почему работает</b> Коротко и запоминается. Вся воронка уходит в директ через кодовые слова.</div></div></details>
+              <details><summary><span class="num">09</span><span>Факты строкой + цена входа</span></summary><div class="body">
+                <div class="pat">С [год]. Автор [N] книг. [Методика]. Опыт в [N] нишах. В [N] странах. [Продукт] за [цена] 👇</div>
+                <div class="real">«С 2011. Автор 7 книг. Блог про рост бизнеса. Своя методика 850 точек роста. Опыт в 1000 нишах. В 50 странах. Интенсив 5 дн за 19 долл 👇»</div>
+                <div class="go"><b>Почему работает</b> Стена фактов снимает вопрос «почему ей верить», а дешёвый вход с ценой сразу продаёт.</div></div></details>
+              <details><summary><span class="num">10</span><span>Список ▪ проекты → обещание → о чём блог</span></summary><div class="body">
+                <div class="pat">▪ [Проекты, бренды] ▪ [Результат для клиента] ▪ [О чём контент]</div>
+                <div class="real">«▪ Ectem.ru, HyperScript.ru ▪ Рост конверсии и выручки за результат ▪ Разборы сильных продаж и ошибок»</div>
+                <div class="go"><b>Почему работает</b> Каждая строка отвечает на свой вопрос: кто ты, что получу, зачем подписываться.</div></div></details>
+              <details><summary><span class="num">11</span><span>Опыт + статус клиентов</span></summary><div class="body">
+                <div class="pat">▫ [N] лет [делаю что] для [кого] ▫ Клиенты из [статусные сообщества]</div>
+                <div class="real">«7 лет продвигаю предпринимателей / клиенты из Club500 и Forbes»</div>
+                <div class="go"><b>Почему работает</b> Статус клиентов работает сильнее собственных регалий: «если им помогла, поможет и мне».</div></div></details>
+            </div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Выберите 2–3 формулы и напишите по варианту, затем посчитайте знаки (до 150). Оставьте тот, где есть цифра, польза и один призыв. Не знаете, какая формула ближе: подойдёт «Что делаю + для кого + цифра + обещание» или «Достижение → проект → продукт с датой».</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 05 -->
+      <article class="step rv" data-id="s5">
+        <div class="n">05</div>
+        <div>
+          <h3><small>Профиль</small>Ссылка: куда вести дальше</h3>
+          <p class="why">Шапка продаёт следующий шаг, а не продукт. Продажа случается позже: через канал, эфир, анкету или кодовое слово.</p>
+          <div class="cols">
+            <div class="blk"><h4>Куда ведут эталоны</h4>
+              <table class="tbl">
+                <tr><td>Telegram-канал</td><td><span>прогрев в канале → запуск продукта</span></td></tr>
+                <tr><td>Telegram-бот</td><td><span>чат и программа тренинга, метка «из шапки»</span></td></tr>
+                <tr><td>Бесплатная лекция</td><td><span>лендинг + подарок за регистрацию → марафон</span></td></tr>
+                <tr><td>Сайт продукта</td><td><span>платный клуб, оплата помесячно</span></td></tr>
+                <tr><td>Слово в директ</td><td><span>материал за слово → канал, эфир, интенсив</span></td></tr>
+              </table></div>
+            <div class="blk"><h4>Правила</h4><ul>
+              <li>В ссылку ставят лид-магнит, что-то бесплатное: канал, бот, регистрация на эфир.</li>
+              <li>Ставьте метку источника «shapka», чтобы видеть, откуда пришли заявки.</li>
+              <li>Instagram даёт несколько ссылок: первой пусть стоит та, что приводит клиентов.</li>
+              <li>Ссылки нет совсем? Тогда воронка идёт через рилсы и закрепы с кодовым словом.</li>
+              <li>Формулировку призыва можно менять раз в квартал, ссылку оставлять.</li>
+            </ul></div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Решите: один шаг, на который вы ведёте новичка. Подготовьте для него ссылку с меткой.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 06 -->
+      <article class="step rv" data-id="s6">
+        <div class="n">06</div>
+        <div>
+          <h3><small>Лента</small>Хайлайтсы: до 10 кружков</h3>
+          <p class="why">Закреплённые сторис. Человек смотрит их сразу после шапки. Первые 3 кружка видят все: туда ставим продукт или главный триггер.</p>
+          <div class="cols one"><div class="blk">
+            <table class="tbl">
+              <tr><th>Кружок</th><th>Что внутри</th></tr>
+              <tr><td>Продукт · 1–2</td><td><span>«Интенсив», «Мой курс», «Тренинг», «Консультация»</span></td></tr>
+              <tr><td>Кейсы · 1–2</td><td><span>С цифрой или именем: «Запуск на 20», «+4 млн», «14 млн»</span></td></tr>
+              <tr><td>Вход для новеньких</td><td><span>«Кто я», «Обо мне», «Новеньким», «Мой путь»</span></td></tr>
+              <tr><td>Отзывы</td><td><span>Отдельный кружок или отдельный аккаунт отзывов</span></td></tr>
+              <tr><td>Запросы аудитории · 2–3</td><td><span>То, о чём спрашивают подписчики</span></td></tr>
+              <tr><td>Личное · 2–3</td><td><span>«−15 кг», «Life», «День рождения»</span></td></tr>
+              <tr><td>Интрига</td><td><span>«Мой секрет», «32 дня до…», «Скепсис»</span></td></tr>
+              <tr><td>Статус и площадки</td><td><span>«Forbes», «YouTube», «Telegram», «Наш подкаст»</span></td></tr>
+            </table>
+            <p style="margin-top:14px">Названия языком клиента, из 1–2 слов. Обложки в одном стиле. Такие кружки часто начинают с интриги или темы, которая людям интересна, и только потом ведут к кейсам и продукту.</p>
+            <p>Хотите «вечный прогрев»: соберите один кружок с цепочкой сторис «боль → объяснение → желаемый результат → как работает продукт → простой призыв».</p>
+          </div></div>
+          <div class="do"><div><b>Что сделать</b>Составьте список из 5–7 кружков по этой таблице. Первые три отдайте продукту, кейсам и входу для новеньких.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 07 -->
+      <article class="step rv" data-id="s7">
+        <div class="n">07</div>
+        <div>
+          <h3><small>Лента</small>Три закрепа: «Обо мне», «Услуги», «Кейсы»</h3>
+          <p class="why">Стандарт WISDOM. Первые три поста в сетке отвечают на вопросы «кто она, чем может помочь, как это работает у других». Форма любая: рилс, карусель, длинный пост или совместный пост с аккаунтом отзывов.</p>
+          <div class="cols">
+            <div class="blk"><h4>1. Обо мне</h4><ul>
+              <li>Регалии и цифры, путь, история трансформации, суперсилы, личные факты.</li>
+              <li>Хук голосом подписчика: «Кто она? Откуда деньги?»</li>
+              <li><b>Карусель-знакомство</b> на 10 слайдов: «Давайте познакомимся» + роли, личное, главное достижение, поворот, масштаб цифрами, что сейчас, финал «расскажите о себе».</li>
+              <li><b>Рилс-знакомство:</b> быстрая нарезка кадров, голос за кадром от первого лица, крупные субтитры, цифры поверх кадра.</li>
+            </ul></div>
+            <div class="blk"><h4>2. Услуги</h4><ul>
+              <li>Для кого, что можно купить сейчас, что входит, формат, срок, цена, как купить.</li>
+              <li>Призыв: кодовое слово или ссылка.</li>
+              <li>Перед запуском закреп «Услуги» заменяют на продающий рилс с датой.</li>
+            </ul><h4 style="margin-top:22px">3. Кейсы</h4><ul>
+              <li>3–5 историй: клиент → точка А → что сделали → точка Б и срок → скрин или отзыв.</li>
+              <li>Делайте красиво, не «в лоб»: карусель или рилс с цифрами.</li>
+              <li>Формат кейса: обложка-обещание, кто клиент, запрос, что сделали, результат через месяц, призыв.</li>
+            </ul></div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Для каждого из трёх закрепов выберите форму и набросайте тезисы. У каждого закрепа должны быть хук, ваши цифры и один призыв.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 08 -->
+      <article class="step rv" data-id="s8">
+        <div class="n">08</div>
+        <div>
+          <h3><small>Заявки</small>Призыв к действию</h3>
+          <p class="why">Закреп собирает заявки, если в конце ясно, что делать. Лучший вариант — кодовое слово.</p>
+          <div class="cols">
+            <div class="blk"><h4>4 вида призыва</h4><ul>
+              <li><b>Кодовое слово в комментариях.</b> «СОСТОЯНИЕ», «НОЯБРЬ», «СРОЧНО». Комментарии помогают алгоритму показывать закреп дальше.</li>
+              <li><b>Слово в директ.</b> «пиши КЛУБ», «ФАЙЛ», «КОНСУЛЬТАЦИЯ».</li>
+              <li><b>Ссылка в шапке.</b> «Программа по ссылке в шапке профиля».</li>
+              <li><b>Знакомство.</b> «Расскажите о себе: чем занимаетесь, давно ли подписаны?»</li>
+            </ul></div>
+            <div class="blk"><h4>Как выбрать</h4><p>В каждом закрепе — хук, ваши цифры и один призыв, лучше всего кодовое слово. Слово работает вместе с воронкой: человек пишет его, получает материал в директ и идёт дальше в канал, бот или на эфир.</p></div>
+          </div>
+          <div class="do"><div><b>Что сделать</b>Придумайте кодовое слово и решите, что человек получает за него в личные сообщения.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 09 -->
+      <article class="step rv" data-id="s9">
+        <div class="n">09</div>
+        <div>
+          <h3><small>Проверка</small>Чек-лист упаковки</h3>
+          <p class="why">Прогоните профиль по списку. Главный тест: человек, который видит вас впервые, за 3 секунды понимает, о чём вы.</p>
+          <div class="cols one"><div class="blk"><ul id="check">
+            <li>Аватар: лицо крупно, взгляд в камеру, однотонный фон</li>
+            <li>Имя профиля: имя + ключевое слово ниши</li>
+            <li>Шапка по одной из 11 формул: кто я и для кого + цифра + обещание или продукт</li>
+            <li>Ссылка ведёт на следующий шаг: канал, бот, бесплатный эфир, анкета</li>
+            <li>До 10 хайлайтсов: продукт, кейсы, «кто я», отзывы, запросы, личное. Первые 3 продают</li>
+            <li>3 закрепа: «Обо мне», «Услуги», «Кейсы» — рилс, карусель или пост</li>
+            <li>В каждом закрепе хук, личные цифры и один призыв (лучше кодовое слово)</li>
+            <li>Человек, который видит вас впервые, за 3 секунды понимает, о чём вы</li>
+          </ul></div></div>
+          <div class="do"><div><b>Что сделать</b>Покажите профиль человеку, который вас не знает, и спросите: «О чём этот блог и что мне сделать?» Если ответит верно, упаковка работает.</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="step rv" data-id="s10">
+        <div class="n">10</div>
+        <div>
+          <h3><small>Помощник</small>Подключите агента-упаковщика</h3>
+          <p class="why">Агент сам проведёт вас по анкете, разберёт конкурентов и выдаст готовую упаковку с текстами. Подробная инструкция ниже на этой странице.</p>
+          <div class="do"><div><b>Что сделать</b>Скачайте архив, подключите по инструкции в разделе «Агент» и напишите ему: «Привет, давай упакуем мой профиль».</div>
+            <label class="chk"><input type="checkbox"> Готово</label></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- IDEAS -->
+<section id="ideas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num rv">Главные мысли</div><h2 class="rv">Что стоит запомнить <em>из эфира</em></h2></div>
+      <p class="rv">Двенадцать мыслей, которые Анна повторяла чаще всего. Личные истории участниц убраны, остались принципы: их можно применить к любой нише.</p>
+    </div>
+    <div class="ideas">
+      <div class="idea rv"><span class="num">01</span><h3>Продаём через результат для клиента</h3><p>Главный проверочный вопрос к своей шапке: «ну и что?» Как эта информация поможет человеку решиться на взаимодействие со мной? Пишем о себе так, чтобы между вами и новым человеком появился мостик.</p></div>
+      <div class="idea rv"><span class="num">02</span><h3>Шапка для новичка и живая</h3><p>Её читает тот, кто видит вас впервые. И она меняется вместе с вашими запусками и проектами. Анна сама меняла шапку в августе и уже хочет обновить: это нормально.</p></div>
+      <div class="idea rv"><span class="num">03</span><h3>Сначала знакомство, потом продажа</h3><p>В шапку не ставят «покупайте». Туда ставят открытый мастермайнд, канал, бота, бесплатную лекцию. Чтобы принять решение, человеку нужно сначала с вами познакомиться.</p></div>
+      <div class="idea rv"><span class="num">04</span><h3>Две аудитории — два листа</h3><p>Если вы работаете с разными людьми, разложите две аудитории на два листа. Почувствуйте, с какой вам ресурснее и энергичнее. Если одна из них ваша — оставьте только её.</p></div>
+      <div class="idea rv"><span class="num">05</span><h3>Цифры нужны и в мягких нишах</h3><p>У коучей и психологов результат тоже можно оцифровать: пришёл с таким запросом, получил такой результат, за столько-то месяцев. Цифры, факты, результаты вместо общих слов.</p></div>
+      <div class="idea rv"><span class="num">06</span><h3>Согласие и NDA</h3><p>Просите письменное согласие на публикацию отзыва или кейса. Нет согласия: расскажите кейс без имени. Если у вас NDA, называйте масштаб проекта, а не заказчика. Имена известных людей в коммерческих целях использовать нельзя.</p></div>
+      <div class="idea rv"><span class="num">07</span><h3>Чем больше контекста, тем лучше</h3><p>Скажите нейросети итоговый результат: «моя шапка профиля и три поста: обо мне, услуги, кейсы». И добавьте пожелания: например, «не используй триггеры». Она учтёт.</p></div>
+      <div class="idea rv"><span class="num">08</span><h3>Ответы на вопросы — голосом и в файл</h3><p>Запишите ответы на диктофон и расшифруйте. Если что-то слетит, расшифровка останется с вами навсегда, и её можно загрузить в любого агента.</p></div>
+      <div class="idea rv"><span class="num">09</span><h3>Интервью друг с другом</h3><p>Запишите разговор с подругой по сообществу: задавайте друг другу вопросы, потом расшифруйте и загрузите в нейросеть. На нём можно построить позиционирование и нарезать рилсы. Онлайн тоже подойдёт, хотя красивее в студии.</p></div>
+      <div class="idea rv"><span class="num">10</span><h3>Нейросеть не отказывает, если уточнять</h3><p>Не получается — не сдавайтесь. Спросите, как сделать, попросите объяснить самым простым языком или показать на примере. Дайте образец: «хочу вот так».</p></div>
+      <div class="idea rv"><span class="num">11</span><h3>В ChatGPT работайте через Codex</h3><p>Когда загружаете архив агента, ChatGPT сам предложит переключиться на Codex. Соглашайтесь: это режим агентов, они сами создают шапку и посты по вашей информации. Архив можно загружать целиком или файлами: в нём одно и то же.</p></div>
+      <div class="idea rv"><span class="num">12</span><h3>Перфекционизм теперь на вашей стороне</h3><p>Мы доупакуем профиль, обриллиантим, и выйти будет не стыдно. А остальное — смиренные действия: идём и делаем. Действие — единственное, что даёт новый результат.</p></div>
+    </div>
+
+    <div class="hw rv">
+      <div class="a">
+        <div class="eyebrow">Домашнее задание</div>
+        <h3>До следующего вторника — <em>новый профиль</em></h3>
+        <div class="blk"><ul>
+          <li>Новая <b>шапка профиля</b>.</li>
+          <li>Новый <b>аватар</b>, если нынешний не упакован.</li>
+          <li><b>Три упаковочных поста:</b> обо мне, услуги, кейсы.</li>
+          <li>Продумать, <b>куда вы ведёте</b> новичка.</li>
+        </ul></div>
+        <div class="dates">
+          <div class="dt"><b>8 декабря</b><span>вторник · срок задания</span></div>
+          <div class="dt"><b>10 декабря</b><span>четверг · мастер-класс по настройке ИИ</span></div>
+        </div>
+      </div>
+      <div class="b">
+        <div class="eyebrow">Практика в чате</div>
+        <h3 style="font-size:clamp(22px,2.2vw,30px)">Сверяйтесь друг с другом</h3>
+        <p>Анна тоже переупаковывает свой профиль вместе с вами и отчитается во вторник.</p>
+        <div class="blk"><ul>
+          <li>Пришлите в общий чат шапку или самопрезентацию: текстом или кружочком.</li>
+          <li>Добавьте контекст: чем занимаетесь, что сейчас продаёте, насколько понятно.</li>
+          <li>Давайте обратную связь в общем чате, не по маленьким группам.</li>
+          <li>Подберите пару для знакомства и взаимных вопросов.</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FILES -->
+<section id="files" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num rv">Материалы</div><h2 class="rv">Все файлы, <em>которые выдавались</em></h2></div>
+      <p class="rv">Всё, что Анна выкладывала в чат: агент-упаковщик, анкета и презентация эфира. Можно скачать одним архивом или по отдельности.</p>
+    </div>
+    <div class="bigdl rv">
+      <div><h3>Агент-упаковщик одним архивом</h3><p>Все 8 файлов агента: инструкция, метод позиционирования, база упаковки, каталог вариантов, разбор 11 эталонов, контент личного бренда и анкета.</p></div>
+      <a class="btn" href="files/agent-upakovshchik-dlya-uchastnic.zip" download="АГЕНТ-УПАКОВЩИК-для-участниц.zip">Скачать архив · zip</a>
+    </div>
+    <div class="files">
+      <div class="file rv"><span class="fn">00</span><div><h4>Как подключить</h4><p>Пошаговая инструкция для Claude и ChatGPT.</p><span class="ext">md</span></div><a class="dl" href="files/00-kak-podklyuchit.md" download="00-КАК-ПОДКЛЮЧИТЬ.md">Скачать</a></div>
+      <div class="file rv"><span class="fn">01</span><div><h4>Инструкция агента</h4><p>Кто агент, как задаёт вопросы, что выдаёт. Вставляется в нейросеть как инструкция.</p><span class="ext">md</span></div><a class="dl" href="files/01-instrukciya-agenta.md" download="01-ИНСТРУКЦИЯ-АГЕНТА.md">Скачать</a></div>
+      <div class="file rv"><span class="fn">02</span><div><h4>Позиционирование: 5 шагов</h4><p>Авторский метод Анны Корнеевой.</p><span class="ext">md</span></div><a class="dl" href="files/02-pozicionirovanie-5-shagov.md" download="02-ПОЗИЦИОНИРОВАНИЕ-5-шагов.md">Скачать</a></div>
+      <div class="file rv"><span class="fn">03</span><div><h4>База упаковки Instagram</h4><p>Правила аватара, ника, шапки, ссылки, хайлайтсов, закрепов, чек-лист.</p><span class="ext">md</span></div><a class="dl" href="files/03-baza-upakovki-instagram.md" download="03-БАЗА-упаковки-Instagram.md">Скачать</a></div>
+      <div class="file rv"><span class="fn">04</span><div><h4>Варианты шапки, хайлайтсов, закрепов</h4><p>Каталог: 7 типов имени, 11 формул шапки, роли и формы закрепов.</p><span class="ext">md</span></div><a class="dl" href="files/04-varianty-shapki-hajlajtsov-zakrepov.md" download="04-ВАРИАНТЫ-шапки-хайлайтсов-закрепов.md">Скачать</a></div>
+      <div class="file rv"><span class="fn">05</span><div><h4>Эталонные профили: разбор</h4><p>Разбор 11 сильных профилей.</p><span class="ext">md</span></div><a class="dl" href="files/05-etalonnye-profili-razbor.md" download="05-ЭТАЛОННЫЕ-ПРОФИЛИ-разбор.md">Скачать</a></div>
+      <div class="file rv"><span class="fn">06</span><div><h4>Контент личного бренда</h4><p>4 типа контента и 5 источников контента для блога эксперта.</p><span class="ext">md</span></div><a class="dl" href="files/06-kontent-lichnogo-brenda.md" download="06-КОНТЕНТ-ЛИЧНОГО-БРЕНДА.md">Скачать</a></div>
+      <div class="file rv"><span class="fn">07</span><div><h4>Анкета: 15 вопросов + референсы</h4><p>Подготовка к мастер-классу. Отвечайте письменно или голосом.</p><span class="ext">pdf</span></div><a class="dl" href="files/07-anketa-chek-list-wisdom.pdf" download="07-АНКЕТА-чек-лист-WISDOM.pdf">Скачать</a></div>
+      <div class="file rv"><span class="fn">★</span><div><h4>Презентация эфира</h4><p>«Упаковка блога в Instagram»: 11 эталонных профилей, 29 слайдов.</p><span class="ext">pdf</span></div><a class="dl" href="files/prezentaciya-upakovka-bloga-etalony.pdf" download="WISDOM-Упаковка-блога-в-Instagram-эталоны.pdf">Скачать</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENT -->
+<section id="agent">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num rv">Агент-упаковщик</div><h2 class="rv">Как подключить <em>и как работает</em></h2></div>
+      <p class="rv">Агент ничего не выдумывает: где не хватает данных, он ставит [скобки] и задаёт вопрос. Чем подробнее ваши ответы, тем точнее упаковка.</p>
+    </div>
+    <div class="agent">
+      <div>
+        <div class="tabs" role="tablist">
+          <button class="tab on" data-p="p1" type="button">Claude</button>
+          <button class="tab" data-p="p2" type="button">ChatGPT</button>
+          <button class="tab" data-p="p3" type="button">Без проекта</button>
+        </div>
+        <div class="pane on" id="p1"><ol class="ol">
+          <li>Слева «Projects» → «Create project», назовите «Упаковщик профиля».</li>
+          <li>В «Project instructions» вставьте весь текст из файла <b>01</b>.</li>
+          <li>В «Project knowledge» загрузите файлы <b>02–07</b>.</li>
+          <li>Откройте чат внутри проекта и напишите: «Привет, давай упакуем мой профиль».</li>
+        </ol></div>
+        <div class="pane" id="p2"><ol class="ol">
+          <li>«Explore GPTs» → «Create» → вкладка «Configure».</li>
+          <li>В «Instructions» вставьте текст из файла <b>01</b>.</li>
+          <li>В «Knowledge» загрузите файлы <b>02–07</b>. Включите «Web Search», чтобы агент сам смотрел конкурентов.</li>
+          <li>Сохраните и напишите: «Привет, давай упакуем мой профиль».</li>
+        </ol></div>
+        <div class="pane" id="p3"><ol class="ol">
+          <li>Нет возможности создать проект или GPT? Откройте новый чат.</li>
+          <li>Прикрепите все файлы <b>02–07</b>.</li>
+          <li>Первым сообщением вставьте текст из файла <b>01</b>.</li>
+          <li>Напишите: «Привет, давай упакуем мой профиль».</li>
+        </ol></div>
+        <div class="copybox">
+          <button class="btn small" id="copyBtn" type="button">Скопировать инструкцию агента</button>
+          <span class="copymsg" id="copyMsg"></span>
+        </div>
+        <div class="tips">
+          <h4>Если нет платной версии</h4>
+          <ul>
+            <li>В идеале нужна платная: тогда агент работает «в формате агента».</li>
+            <li>Бесплатную тоже можно попробовать. Закиньте файлы и напишите: «изучи и запомни эту информацию». Как маркетолог он станет умнее, но полноценным агентом вряд ли станет.</li>
+            <li>Сохраняет ли бесплатная версия эту информацию, Анна не знает: проверьте на себе.</li>
+            <li>Лучше с компьютера, не с телефона.</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow" style="margin-bottom:14px">Как идёт работа</div>
+        <ol class="stages">
+          <li><b>Анкета, 15 вопросов</b><span>Блоками по 5. Можно надиктовать голосом и прислать расшифровку.</span></li>
+          <li><b>Разбор конкурентов</b><span>5–7 профилей в русском и 5–7 в англоязычном сегменте: шапка, хайлайтсы, закрепы, что работает.</span></li>
+          <li><b>Уточняющие вопросы</b><span>Агент сверяет ваши ответы с тем, что нашёл, и просит цифры, кейсы, истории.</span></li>
+          <li><b>Упаковка</b><span>Позиционирование, аватар, ник, 3 варианта шапки, ссылка, хайлайтсы со сценариями сторис, 3 закрепа с текстами и подписями.</span></li>
+          <li><b>Список «что нужно от вас»</b><span>Фото, цифры, согласия и 3 действия на сегодня.</span></li>
+        </ol>
+        <p style="margin-top:22px;color:var(--grey);font-size:15px">Куда вести людей из шапки (канал, бот, эфир), агенту стоит подсказать самим: он предложит варианты, но решение за вами.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ETALONS -->
+<section id="etalons" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num rv">Насмотренность</div><h2 class="rv">11 эталонных профилей, <em>на которые стоит смотреть</em></h2></div>
+      <p class="rv">Профили с сильной продающей упаковкой. Подпишитесь, посмотрите шапки, хайлайтсы и закрепы и возьмите принцип. Чужие тексты и визуалы не копируем.</p>
+    </div>
+    <div class="et-wrap"><div class="et">
+      <a class="it rv" href="https://www.instagram.com/jane_star/" target="_blank" rel="noopener"><div class="nm">Женя Старилова</div><div class="hd">@jane_star · контент-маркетинг</div><div class="fm">Формула 1: что делаю + для кого + цифра + обещание.</div><div class="to"><b>Ведёт</b>через рилсы в закрытый канал и бесплатный мастер-класс</div></a>
+      <a class="it rv" href="https://www.instagram.com/mayyabelova_/" target="_blank" rel="noopener"><div class="nm">Майя Белова</div><div class="hd">@mayyabelova_ · мужская психология</div><div class="fm">Формула 2: титул капсом + массовый результат. Сильные продающие закрепы.</div><div class="to"><b>Ведёт</b>в Telegram-канал, кодовое слово → предзапись</div></a>
+      <a class="it rv" href="https://www.instagram.com/pavelgitelman/" target="_blank" rel="noopener"><div class="nm">Павел Гительман</div><div class="hd">@pavelgitelman · бизнес, команды</div><div class="fm">Формула 3: достижение → проект → продукт с датой. Образцовый закреп с кейсами.</div><div class="to"><b>Ведёт</b>в бота с меткой, затем чат и тренинг</div></a>
+      <a class="it rv" href="https://www.instagram.com/arina_alexx/" target="_blank" rel="noopener"><div class="nm">Арина Алекс</div><div class="hd">@arina_alexx · рилс и SMM</div><div class="fm">Формула 4: результат + масштаб + деньги. Отзывы вынесены в отдельный аккаунт.</div><div class="to"><b>Ведёт</b>на бесплатную лекцию с подарком, затем марафон</div></a>
+      <a class="it rv" href="https://www.instagram.com/svetlana.moeller/" target="_blank" rel="noopener"><div class="nm">Светлана Мёллер</div><div class="hd">@svetlana.moeller · психология</div><div class="fm">Формула 5: интрига-анонс с датой. Шапка как анонс запуска.</div><div class="to"><b>Ведёт</b>в Telegram-канал и бота</div></a>
+      <a class="it rv" href="https://www.instagram.com/doctor_zubareva/" target="_blank" rel="noopener"><div class="nm">Наталья Зубарева</div><div class="hd">@doctor_zubareva · медицина</div><div class="fm">Формула 6: регалии списком с эмодзи, каждый проект на свой аккаунт.</div><div class="to"><b>Ведёт</b>на сайт платного клуба</div></a>
+      <a class="it rv" href="https://www.instagram.com/dashkiev/" target="_blank" rel="noopener"><div class="nm">Михаил Дашкиев</div><div class="hd">@dashkiev · бизнес</div><div class="fm">Формула 7: роли через точку. Когда имя уже бренд. Сильные прогревы в хайлайтсах.</div><div class="to"><b>Ведёт</b>в Telegram-канал, консультации через ассистента</div></a>
+      <a class="it rv" href="https://www.instagram.com/egor.pyrikov/" target="_blank" rel="noopener"><div class="nm">Егор Пыриков</div><div class="hd">@egor.pyrikov · продюсирование</div><div class="fm">Формула 8: роль + метафора. Всего 4 хайлайтса, все статусные.</div><div class="to"><b>Ведёт</b>через кодовые слова в директ</div></a>
+      <a class="it rv" href="https://www.instagram.com/katerina_ukolova_life/" target="_blank" rel="noopener"><div class="nm">Катерина Уколова</div><div class="hd">@katerina_ukolova_life · продажи</div><div class="fm">Формула 9: факты строкой + цена входа.</div><div class="to"><b>Ведёт</b>кодовым словом в каждом посте → интенсив</div></a>
+      <a class="it rv" href="https://www.instagram.com/belochkina_nastassia/" target="_blank" rel="noopener"><div class="nm">Анастасия Белочкина</div><div class="hd">@belochkina_nastassia · продажи, скрипты</div><div class="fm">Формула 10: список ▪ проекты → обещание → о чём блог.</div><div class="to"><b>Ведёт</b>в Telegram-канал, первый хайлайтс продаёт интенсив</div></a>
+      <a class="it rv" href="https://www.instagram.com/bukhaeva.tv/" target="_blank" rel="noopener"><div class="nm">Виктория Бухаева</div><div class="hd">@bukhaeva.tv · личный бренд</div><div class="fm">Формула 11: опыт + статус клиентов. Закреп-кейс «Результат консультации».</div><div class="to"><b>Ведёт</b>в Telegram-канал, слово «КОНСУЛЬТАЦИЯ» в директ</div></a>
+      <a class="it rv" href="https://www.instagram.com/rodeoanna/" target="_blank" rel="noopener"><div class="nm">Anna Rodé</div><div class="hd">@rodeoanna · рилс-знакомство</div><div class="fm">Образец рилса «Обо мне»: нарезка кадров, голос за кадром, крупные субтитры.</div><div class="to"><b>Итог</b>подпись приглашает познакомиться, 738 комментариев</div></a>
+    </div></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num rv">Вопросы</div><h2 class="rv">Что спрашивали <em>участницы</em></h2></div>
+      <p class="rv">Короткие ответы на то, что обсуждали в чате до и после эфира.</p>
+    </div>
+    <div class="faq rv">
+      <details><summary>Нужен ли платный Claude или ChatGPT?</summary><div class="a">В идеале да: в платной версии агент работает как агент. Бесплатную тоже можно попробовать: загрузите файлы и попросите изучить и запомнить информацию. Полноценным агентом он, скорее всего, не станет, но как маркетолог поумнеет. А ещё всё из мастер-класса можно сделать вручную: принцип и подход важнее инструмента.</div></details>
+      <details><summary>Не получилось разобраться с нейросетью. Что делать?</summary><div class="a"><b>Выдохнуть.</b> Все принципы с эфира можно применить без ИИ: написать шапку и посты от руки. Основная задача мастер-класса — чтобы появилась насмотренность: вы увидели, как можно упаковать профиль. А <b>10 декабря</b> будет более подробный мастер-класс по настройке нейросетей с Анной и Светланой Устратовой.</div></details>
+      <details><summary>Я не смогла подключиться к эфиру. Будет запись?</summary><div class="a">Да, запись выложена в чате «WISDOM | новости». Презентацию можно скачать на этой странице.</div></details>
+      <details><summary>Нужно ли переписать профиль сразу и навсегда?</summary><div class="a">Нет. Шапка и закрепы живые: их меняют под запуск, проект и ваши цели. Анна, например, сама меняла шапку в августе и уже собирается обновлять. Делайте версию, проверяйте гипотезу, меняйте.</div></details>
+      <details><summary>Что прислать в чат?</summary><div class="a">Сегодня — скриншот текущего профиля («точку А») или самопрезентацию. До вторника, 8 декабря, — новую шапку, аватар и три поста. Добавьте контекст: чем занимаетесь, что продаёте, насколько понятно.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT -->
+<section class="next-sec" style="padding:0">
+  <div class="wrap next">
+    <div class="c rv">
+      <div class="eyebrow">Что дальше</div>
+      <h3>10 декабря: подробный мастер-класс по настройке ИИ</h3>
+      <p>Анна Корнеева и Светлана Устратова разбирают, как настроить нейросеть под себя. Подготовьтесь: ответьте на 15 вопросов анкеты и откройте свой профиль.</p>
+      <a class="btn" href="#files">Скачать анкету и файлы</a>
+    </div>
+    <div class="c rv">
+      <div class="eyebrow">Запись и чат</div>
+      <h3>Запись эфира и обсуждение — в чате WISDOM</h3>
+      <p>Запись мастер-класса и все вопросы к Анне собраны в чате «WISDOM | новости». Присылайте туда скриншоты своих профилей до и после.</p>
+      <a class="btn ghost" href="#route">Вернуться к шагам</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="mark"><b>WISDOM</b><span>ПРАКТИКУМ</span></div>
+    <small>Материалы и метод: Анна Корнеева, WISDOM · 2026. Страница собрана по эфиру 1 декабря 2026. Примеры чужих профилей приведены для учебной насмотренности: ссылки ведут на оригинальные аккаунты.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* звёздная пыль в шапке */
+  var d=document.getElementById('dust'),ns='http://www.w3.org/2000/svg',s='';
+  for(var i=0;i<46;i++){var x=Math.round(Math.random()*560),y=Math.round(Math.random()*320),r=(Math.random()*1.5+.4).toFixed(1);s+='<circle class="dust" cx="'+x+'" cy="'+y+'" r="'+r+'"/>'}
+  d.innerHTML=s;
+
+  /* появление блоков */
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+    rv.forEach(function(el){io.observe(el)});
+  } else rv.forEach(function(el){el.classList.add('in')});
+
+  /* прогресс по шагам */
+  var KEY='wisdom-upakovka-progress-v1',st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){st={}}
+  var steps=[].slice.call(document.querySelectorAll('.step')),pt=document.getElementById('pt'),pb=document.getElementById('pb');
+  function paint(){
+    var n=0;
+    steps.forEach(function(el){var id=el.getAttribute('data-id'),cb=el.querySelector('.chk input'),on=!!st[id];cb.checked=on;el.classList.toggle('done',on);if(on)n++});
+    pt.textContent='Сделано: '+n+' из '+steps.length;pb.style.width=(n/steps.length*100)+'%';
+  }
+  steps.forEach(function(el){el.querySelector('.chk input').addEventListener('change',function(e){
+    st[el.getAttribute('data-id')]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(x){}paint();
+  })});
+  document.getElementById('reset').addEventListener('click',function(){st={};try{localStorage.removeItem(KEY)}catch(x){}paint()});
+  paint();
+
+  /* вкладки агента */
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.toggle('on',x===t)});
+    [].slice.call(document.querySelectorAll('.pane')).forEach(function(p){p.classList.toggle('on',p.id===t.getAttribute('data-p'))});
+  })});
+
+  /* копирование инструкции */
+  var cb=document.getElementById('copyBtn'),cm=document.getElementById('copyMsg');
+  cb.addEventListener('click',function(){
+    fetch('files/01-instrukciya-agenta.md').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+      if(navigator.clipboard&&navigator.clipboard.writeText){return navigator.clipboard.writeText(t).then(function(){cm.textContent='Инструкция скопирована. Вставьте её в проект или первым сообщением в чат.'})}
+      throw 0;
+    }).catch(function(){cm.innerHTML='Не получилось скопировать. <a href="files/01-instrukciya-agenta.md" download="01-ИНСТРУКЦИЯ-АГЕНТА.md" style="border-bottom:1px solid">Скачайте файл 01</a> и откройте его.'});
+  });
+})();
+</script>
+</body>
+</html>
